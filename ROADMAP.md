@@ -20,3 +20,9 @@
 - [ ] Hospedagem de teste e produção, backups e validação final
 
 Ponto de pausa: v0.1.1 entregue com melhorias de interface solicitadas; validação visual da atualização e configuração GitHub/Supabase pendentes.
+
+## v0.1.3 — Investimentos
+- [x] Editar nome e valor-alvo, preservando os aportes.
+- [x] Excluir meta e registros associados com confirmação explícita.
+- [x] Adicionar testes unitários de edição e exclusão.
+- [ ] Validar interface e persistência no ambiente online.
